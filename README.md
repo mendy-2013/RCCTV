@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 
 ```markdown
@@ -135,3 +136,7 @@ For commercial use, please contact the authors for permission.
 
 
 
+=======
+# RCCTV
+MATLAB codes for the RCCTV regularizer: low-rank and locally smooth tensor modeling.
+>>>>>>> 6c5e8335d1d3dc07328817e3ec2604a8e77d06a4
