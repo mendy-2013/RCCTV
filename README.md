@@ -92,6 +92,11 @@ This formulation jointly captures **global correlations** and **local spatial re
 *(Detailed results and parameter settings can be found in the paper and demo scripts.)*
 
 ---
+## 📄 Download
+You can directly download the camera-ready paper and supplementary materials below:
+
+- [📘 AAAI-26 Camera-Ready PDF](https://github.com/mendy-2013/RCCTV/raw/main/AAAI-26-Camera-Ready.pdf)
+- [📕 Supplementary Material PDF](https://github.com/mendy-2013/RCCTV/raw/main/Supplementary_Material.pdf)
 
 ## 🧾 Citation
 
@@ -100,9 +105,9 @@ If you use this code or methodology in your research, please cite:
 ```bibtex
 @article{Hu2025RCCTV,
   title     = {Representative Coefficient Correlated Total Variation for Low-Rank Tensor Decomposition},
-  author    = {Hu, Mingdi and Jing, Bingyi},
+  author    = {Mingdi Hu ; Hailin Wang; Shuaijiang Li; Kexin Shi;Jiangjun Peng},
   journal   = {To appear in AAAI 2026 (Main Track)},
-  year      = {2025}
+  year      = {2026}
 }
 ```
 
@@ -124,7 +129,7 @@ For commercial use, please contact the authors for permission.
 
 ---
 
-> © 2025 Mingdi Hu. All rights reserved.
+> © 2026 Mingdi Hu. All rights reserved.
 
 
 
