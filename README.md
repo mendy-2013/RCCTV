@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 
 ```markdown
 # RCCTV: Representative Coefficient Correlated Total Variation Regularizer
